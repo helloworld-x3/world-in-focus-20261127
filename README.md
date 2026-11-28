@@ -1,6 +1,12 @@
 # World in Focus
 
+[![make.fun news image bounty](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![Rank](https://make.fun/badge/news-image-20261127/helloworld-x3/world-in-focus-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard)
+[![Reward](https://make.fun/badge/news-image-20261127/helloworld-x3/world-in-focus-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
+
 Five international stories reported on 27 November 2026, composed as a single illustrated front page. The headlines are sized to read at a 300-pixel preview. The artwork was generated for this entry with OpenAI ImageGen, then resized and palette-encoded as a 1024 × 1024 PNG measuring 748,642 bytes.
+
+![World in Focus, 27 November 2026](entry.png)
 
 ## Build
 
