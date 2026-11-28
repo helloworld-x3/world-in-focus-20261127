@@ -1,19 +1,39 @@
 # World in Focus
 
-An illustrated digest of five stories reported on 27 November 2026. The artwork was generated for this entry with OpenAI ImageGen using the brief below, then resized and palette-encoded to meet the contest limits. The competition image is 1024 × 1024 pixels and 725,545 bytes.
+Five international stories reported on 27 November 2026, composed as a single illustrated front page. The headlines are sized to read at a 300-pixel preview. The artwork was generated for this entry with OpenAI ImageGen, then resized and palette-encoded as a 1024 × 1024 PNG measuring 748,642 bytes.
 
 ## Build
 
-Run `node main.ts` on Node.js 22.18+. The program writes the image to `MAKEFUN_OUTPUT_DIR`, defaulting to `/output`. It reuses the supplied image bytes so repeated runs are identical.
+Run `node main.ts` on Node.js 22.18+. The program writes the image to `MAKEFUN_OUTPUT_DIR`, defaulting to `/output`. Repeated runs use the same image bytes.
 
 ## Reporting
 
-- US holiday travel and weather coverage. [Associated Press](https://apnews.com/article/bbf9dad3076a69b9bd18b7c0c80490ad)
-- New Zealand's seat count and coalition arithmetic. [Electoral Commission](https://elections.nz/media-and-news/2026/2026-general-election-official-results), [ABC News](https://www.abc.net.au/news/2026-11-27/official-results-of-new-zealand-s-national-election-announced/107434326)
-- EU talks on the Ukraine loan. [Associated Press](https://apnews.com/article/fd025046850b824b2e62def18408c6b6)
-- Humanitarian outlook from FAO and WFP. [UN Geneva briefing](https://www.unognewsroom.org/story/en/3336/un-geneva-press-briefing-27-november-2026)
-- Rio the panda cub in Bogor, Indonesia. [ANTARA](https://www.antarafoto.com/view/2916079/rio-the-one-year-old-giant-panda-cub-at-bogor-safari-park)
+- EU budget talks left a proposed Ukraine loan unresolved. [Associated Press](https://apnews.com/article/fd025046850b824b2e62def18408c6b6)
+- FAO and WFP warned of worsening acute food insecurity. [UN Geneva briefing](https://www.unognewsroom.org/story/en/3336/un-geneva-press-briefing-27-november-2026)
+- CPTPP parties launched accession negotiations with the UAE, Indonesia and the Philippines. [Joint ministerial statement](https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026)
+- The final New Zealand election count left neither major bloc with a majority. [Electoral Commission](https://elections.nz/media-and-news/2026/2026-general-election-official-results), [ABC News](https://www.abc.net.au/news/2026-11-27/official-results-of-new-zealand-s-national-election-announced/107434326)
+- Holiday storms disrupted travel, with more than 2,200 flights to or from the US delayed. [Associated Press, republished by WSVN](https://wsvn.com/news/us-world/holiday-weather-floods-east-coast/)
 
 ## Image generation brief
 
-> Use case: infographic-diagram. Create one finished square 1024×1024 illustrated editorial front page, an international news digest for Friday 27 November 2026. This is an original illustration, never a photo montage. The composition is a single flowing paper-cut atlas with a generous elegant typographic header, a large graphic Atlantic weather scene on the left, and four integrated vignettes around a muted abstract globe and fine map arcs. Draw a passenger plane grounded beneath rain on a runway for post-Thanksgiving disruption; a hand placing a ballot in an Aotearoa New Zealand ballot box; Brussels/Ukraine flags and a paused document for EU loan talks; dry fields with a food-supply sack for a humanitarian warning; and a small panda cub in bamboo for Indonesia. No violence or military details. Rich editorial silkscreen: crisp silhouettes, cream newsprint, dark marine-blue ink, restrained vermilion and pale teal, tactile halftone; premium typographic hierarchy. Lay out this exact text, clearly and large enough to read: main title 'WORLD IN FOCUS', date '27 NOVEMBER 2026'. Five compact labels aligned with the appropriate scene: 'UNITED STATES' / 'Holiday storm disrupts travel'; 'NEW ZEALAND' / 'Coalition falls short'; 'EUROPE' / 'Ukraine loan talks stall'; 'FOOD SECURITY' / 'UN warns of worsening hunger'; 'INDONESIA' / 'Panda cub Rio turns one'. Footer small but clear 'AP · ELECTIONS NZ · UNITED NATIONS' and 'EDITORIAL ILLUSTRATION'. Use the correct spelling and exact capitalization. Keep safe title and text margins. No other text, gibberish, logo, watermark, news brand imitation, extra panels, unverified numbers or imagery that presents predicted events as having occurred.
+> Create one finished 1024×1024 original editorial illustration for a day-of-news image contest. It must still communicate all five events in a 300×300 thumbnail. Design a modern international newspaper cover as one continuous linocut newspaper column: very large masthead, then exactly five evenly paced horizontal news bands, with a continuous dark teal coastline/ink thread stitching the left third of the bands together. Each band reserves the full clean right two-thirds for a dark, bold, high-contrast, genuinely typeset headline on warm ivory. Use clear heavy condensed sans-serif letterforms with enough spacing, two lines for a headline if helpful. Illustrations to the left are surprising dense hand-carved shapes, combining crisp vermilion, dark ink, ochre and pale jade with restrained halftone. No photography, no corporate logos, no map borders or fake brand marks. This is one asymmetric composition, with confident editorial white space. No miniature paragraphs, no footer, no incidental characters on signs, no ambiguous clipped headline, no faux text. The only text is exactly these words in this order:
+> WORLD IN FOCUS
+> 27 NOVEMBER 2026
+>
+> EUROPE
+> Ukraine loan talks stall
+>
+> FOOD SECURITY
+> UN warns hunger will deepen
+>
+> PACIFIC TRADE
+> CPTPP opens entry talks
+> UAE · Indonesia · Philippines
+>
+> NEW ZEALAND
+> Election ends in deadlock
+>
+> UNITED STATES
+> Storm delays 2,200+ flights
+>
+> Use the same clean consistent hierarchy across all bands. Each topic label is secondary and the headline is at least twice as large as the label. Top band illustration is a blue and gold document stalled at a Brussels desk. Second band is an empty grain bowl held by two hands against a drought horizon, without distress imagery. Third is cargo cranes and a ship off Hanoi, symbolic with no flags. Fourth is a ballot going into a ballot box and silver fern. Fifth is a grounded passenger jet and slanting rain on a runway. Treat these as stylized illustrations, not documentary photos. Use the canvas edge confidently with safe type margins. The date is prominent. Composition should communicate clearly when read from top to bottom.
